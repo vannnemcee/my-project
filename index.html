@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow - Manajemen Tugas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>TaskFlow</h1>
+            <p>Catat dan selesaikan tugas harianmu dengan rapi.</p>
+        </header>
+
+        <form id="task-form" class="input-group">
+            <input type="text" id="task-input" placeholder="Tulis tugas baru..." required autocomplete="off">
+            <button type="submit">Tambah</button>
+        </form>
+
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">Semua</button>
+            <button class="filter-btn" data-filter="pending">Belum Selesai</button>
+            <button class="filter-btn" data-filter="completed">Selesai</button>
+        </div>
+
+        <ul id="task-list"></ul>
+
+        <footer>
+            <span id="task-count">0 tugas tersisa</span>
+            <button id="clear-completed">Hapus yang Selesai</button>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
